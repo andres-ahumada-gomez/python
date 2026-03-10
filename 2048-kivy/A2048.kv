@@ -1,0 +1,30 @@
+BoxLayout48:
+
+<BoxLayout48@BoxLayout>:
+    orientation: "horizontal"
+    Button:
+        text: "Andrés"
+        size_hint: .5, .5
+        # x, center_x, right
+        # y, center_y, top
+        pos_hint: {"y":.3}
+    Button:
+        text: "B"
+        # size: "40dp", "40dp"
+        size_hint: None , None
+        #height: "40dp"
+        # width: "100dp"
+    Label:
+        text: "C"
+
+    BoxLayout:
+        orientation: "vertical"
+        spacing: "10dp"
+        Button:
+            text: "D1"
+        Button:
+            text: "D2"
+        Button:
+            text: "D3"
+        Button:
+            text: "D4"

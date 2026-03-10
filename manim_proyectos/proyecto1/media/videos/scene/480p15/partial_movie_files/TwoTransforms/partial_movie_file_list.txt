@@ -1,0 +1,8 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/TwoTransforms/1584795214_1703504961_3481380946.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/TwoTransforms/4072820271_1090784476_3481380946.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/TwoTransforms/4072820271_627510203_3481380946.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/TwoTransforms/4072820271_2574473371_631829896.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/TwoTransforms/4072820271_2276068630_622240751.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/TwoTransforms/4072820271_1136907899_1909981450.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/TwoTransforms/4072820271_2833632295_2692739811.mp4'

@@ -1,2 +1,0 @@
-# This file is used internally by FFMPEG.
-file 'file:/Users/andres/Documents/GitHub/python/manim_proyectos/proyecto1/media/videos/scene/480p15/partial_movie_files/Test/1584795214_80733579_223132457.mp4'

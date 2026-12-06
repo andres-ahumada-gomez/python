@@ -1,5 +1,2 @@
-media/
-*.mp4
-input_*.txt
 __pycache__/
 .DS_Store

@@ -1,0 +1,10 @@
+# This file is used internally by FFMPEG.
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/4117458255_2017712782_1659859543.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_2479647873_2845639903.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_1877265109_2558055605.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_2188418765_2206053046.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_521573980_551691870.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_3563116049_1182627870.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_2351747526_236468923.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_1314971715_258222859.mp4'
+file 'file:/Users/andres/Documents/GitHub/python/manim/proy_1/media/videos/proy_1/2160p60/partial_movie_files/EsferaAnimada2/3664596020_1916492086_1378945630.mp4'

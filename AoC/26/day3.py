@@ -1,6 +1,6 @@
 #Parte 1
 lineas=open("input_day3.txt").read().splitlines()
-lineas2=open("input_day3_prueba.txt").read().splitlines()
+lineas2=open("input_day3p.txt").read().splitlines()
 bosque=[]
 bosque_prueba=[]
 for linea in lineas:
@@ -12,10 +12,15 @@ def enc(rejilla,tamaño):
     l=len(rejilla)
     t=tamaño
     e=0
-    for i in range(l-t+1):
-        if rejilla[i][i]=="#" and rejilla[i+t][i]=="#" and rejilla[i][i+t]=="#" and rejilla[i+t][i+t]=="#":
-            e+=1
+    for i in range(l-t):
+        for j in range(l-t):
+            if rejilla[i][j]=="#" and rejilla[i+t][j]=="#" and rejilla[i][j+t]=="#" and rejilla[i+t][j+t]=="#":
+                e+=1
     return e
 
+c=0
+for i in range(1,len(bosque)):
+    c+=enc(bosque,i)
+print(c)
 
-print(bosque_prueba)
+#Parte 2

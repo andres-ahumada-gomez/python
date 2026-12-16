@@ -14,7 +14,7 @@ def enc(rejilla,tamaño):
     e=0
     for i in range(l-t):
         for j in range(l-t):
-            if rejilla[i][j]=="#" and rejilla[i+t][j]=="#" and rejilla[i][j+t]=="#" and rejilla[i+t][j+t]=="#":
+            if (rejilla[i][j],rejilla[i+t][j])==("#","#") and (rejilla[i][j+t],rejilla[i+t][j+t])==("#","#"):
                 e+=1
     return e
 
@@ -24,3 +24,38 @@ for i in range(1,len(bosque)):
 print(c)
 
 #Parte 2
+
+def convertir_en_numeros(rejilla):
+    for i in range(len(rejilla)):
+        for j in range(len(rejilla[0])):
+            if rejilla[i][j] == ".":
+                rejilla[i][j]=0
+            else:
+                rejilla[i][j]=1
+    return rejilla
+
+bosque_prueba=convertir_en_numeros(bosque_prueba)
+
+def agregar_marco(red):
+    l1=len(red)
+    red = [[0] * l1] + red + [[0] * l1]
+    l=len(red)
+    for i in range(l):
+        red[i].append(0)
+        red[i].insert(0,0)
+    return red
+
+b=agregar_marco(bosque_prueba)
+for i in range(len(b)):
+    print(b[i])
+
+
+def enc(rejilla,tamaño,a,b):
+    l=len(rejilla)
+    t=tamaño
+    e=0
+    for i in range(l-t):
+        for j in range(l-t):
+            if (rejilla[i][j],rejilla[i+a][j+b])==("#","#") and (rejilla[i-b][j+a],rejilla[i+t-b][j+t+a])==("#","#"):
+                e+=1
+    return e

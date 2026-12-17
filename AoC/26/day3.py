@@ -34,8 +34,6 @@ def convertir_en_numeros(rejilla):
                 rejilla[i][j]=1
     return rejilla
 
-bosque_prueba=convertir_en_numeros(bosque_prueba)
-
 def agregar_marco(red):
     l1=len(red)
     red = [[0] * l1] + red + [[0] * l1]
@@ -45,7 +43,16 @@ def agregar_marco(red):
         red[i].insert(0,0)
     return red
 
-b=agregar_marco(bosque_prueba)
+b=convertir_en_numeros(bosque_prueba)
+lb=len(b)
+
+print(lb)
+b=bosque_prueba
+for i in range(lb):
+    b=agregar_marco(b)
+
+print(len(b))
+
 for i in range(len(b)):
     print(b[i])
 
@@ -56,6 +63,6 @@ def enc(rejilla,tamaño,a,b):
     e=0
     for i in range(l-t):
         for j in range(l-t):
-            if (rejilla[i][j],rejilla[i+a][j+b])==("#","#") and (rejilla[i-b][j+a],rejilla[i+t-b][j+t+a])==("#","#"):
+            if (rejilla[i][j],rejilla[i+a][j+b])==(1,1) and (rejilla[i-b][j+a],rejilla[i+t-b][j+t+a])==(1,1):
                 e+=1
     return e

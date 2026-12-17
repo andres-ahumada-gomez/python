@@ -1,8 +1,10 @@
 #Parte 1
 lineas=open("input_day3.txt").read().splitlines()
 lineas2=open("input_day3p.txt").read().splitlines()
+
 bosque=[]
 bosque_prueba=[]
+
 for linea in lineas:
     bosque.append([c for c in linea])
 for linea in lineas2:
@@ -43,24 +45,29 @@ def agregar_marco(red):
         red[i].insert(0,0)
     return red
 
-b=convertir_en_numeros(bosque_prueba)
+b=convertir_en_numeros(bosque)
 lb=len(b)
 
 for i in range(lb):
     b=agregar_marco(b)
 
-print(len(b))
-
-for i in range(len(b)):
-    print(b[i])
+#for i in range(len(b)):
+#    print(b[i])
 
 
-def enc(rejilla,tamaño,a,b):
-    l=len(rejilla)
-    t=tamaño
+def enc_2(rejilla,a,b):
+    l=int(len(rejilla)/3)
+    l2=int(2*len(rejilla)/3)
     e=0
-    for i in range(l-t):
-        for j in range(l-t):
-            if (rejilla[i][j],rejilla[i+a][j+b])==(1,1) and (rejilla[i-b][j+a],rejilla[i+t-b][j+t+a])==(1,1):
+    for i in range(l,l2):
+        for j in range(l,l2):
+            if (rejilla[i][j],rejilla[i+a][j+b])==(1,1) and (rejilla[i-b][j+a],rejilla[i+a-b][j+b+a])==(1,1):
                 e+=1
     return e
+
+d=0
+for alpha in range(1,lb-1):
+    for beta in range(1,lb-1):
+        d+=enc_2(b,alpha,beta)
+
+print(c+d)

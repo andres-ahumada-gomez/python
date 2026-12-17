@@ -46,8 +46,6 @@ def agregar_marco(red):
 b=convertir_en_numeros(bosque_prueba)
 lb=len(b)
 
-print(lb)
-b=bosque_prueba
 for i in range(lb):
     b=agregar_marco(b)
 
